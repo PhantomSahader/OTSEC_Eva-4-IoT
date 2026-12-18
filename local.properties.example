@@ -1,0 +1,12 @@
+## Plantilla de configuracion local (copiar como local.properties antes de compilar)
+## NUNCA subir local.properties al repositorio Git.
+sdk.dir=RUTA_AL_ANDROID_SDK
+
+# Claves de 32 caracteres exactos (256 bits), identicas a firmware/OTSEC_ESP32_v3_AES256/secrets.h
+OTSEC_TRANSIT_KEY=REEMPLAZAR_CLAVE_AES_32_CHARS___
+OTSEC_HMAC_KEY=REEMPLAZAR_CLAVE_HMAC_32_CHARS__
+
+# Credenciales iniciales locales para poblar SQLite (se hashean con bcrypt + Salt al crear la BD)
+OTSEC_SEED_ADMIN=REEMPLAZAR_CLAVE_ADMIN
+OTSEC_SEED_OPERADOR=REEMPLAZAR_CLAVE_OPERADOR
+OTSEC_SEED_AUDITOR=REEMPLAZAR_CLAVE_AUDITOR
